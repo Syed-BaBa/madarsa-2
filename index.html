@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلیم القرآن صدیقیہ | اسلامی تعلیمی مرکز</title>
+    <meta name="description"
+        content="تعلیم القرآن صدیقیہ - ایک بہترین اسلامی تعلیمی مرکز جہاں جدید اور قدیم علوم کا حسین امتزاج ہے۔">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- AOS Library for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Controls -->
+    <div class="site-controls">
+        <button id="theme-toggle" class="control-btn" title="تبديل موڈ">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="lang-dropdown">
+            <button class="control-btn" title="زبان">
+                <i class="fas fa-language"></i>
+            </button>
+            <ul class="lang-menu">
+                <li onclick="changeLanguage('ur')">اردو</li>
+                <li onclick="changeLanguage('sd')">سنڌي</li>
+                <li onclick="changeLanguage('ar')">العربية</li>
+                <li onclick="changeLanguage('en')">English</li>
+                <li onclick="changeLanguage('fa')">فارسی</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="container">
+            <div class="branding">
+                <h1 id="site-title">تعلیم القرآن صدیقیہ</h1>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">مرکزی صفحہ</a></li>
+                    <li><a href="#about">تعارف</a></li>
+                    <li><a href="#departments">شعبہ جات</a></li>
+                    <li><a href="#admission">داخلہ فارم</a></li>
+                    <li><a href="#contact">رابطہ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-action">
+                <a href="#contact" class="btn btn-dark">آج ہی رابطہ کریں</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-banner">
+        <div class="container" data-aos="fade-up">
+            <h2 class="quran-verse">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</h2>
+            <p class="translation">(اور قرآن کو خوب ٹھہر ٹھہر کر پڑھا کرو)</p>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="about" class="intro-section">
+        <div class="container">
+            <div class="intro-body">
+                <div class="intro-text" data-aos="fade-right">
+                    <h4 class="objective-title">ہمارا مقصد: تعلیمِ دین اور خدمتِ خلق</h4>
+                    <p class="main-desc">"تعلیم القرآن صدیقیہ" ایک دینی و تعلیمی ادارہ ہے جس کا بنیادی مقصد نئی نسل
+                        کو
+                        قرآنِ کریم کی صحیح تلاوت، حفظ اور اسلامی تعلیمات کے زیور سے آراستہ کرنا ہے۔ ہماری کوشش ہے کہ
+                        یہاں سے فارغ التحصیل ہونے والے طلبہ نہ صرف بہترین قاری اور حافظ بنیں، بلکہ معاشرے کے ایک
+                        باکردار
+                        اور باعمل مسلمان ثابت ہوں۔</p>
+
+                    <div class="message-box">
+                        <h5>سرپرستِ اعلیٰ کا پیغام:</h5>
+                        <p>ادارہ ہذا فقیر عبداللہ (Faqeer Abdullah) کی زیرِ سرپرستی اپنی خدمات انجام دے رہا ہے۔ فقیر
+                            عبداللہ صاحب کا وژن ہے کہ دین کی تعلیم کو ہر عام و خاص تک پہنچایا جائے اور قرآنِ پاک کے
+                            نور
+                            سے ہر گھر کو روشن کیا جائے۔</p>
+                    </div>
+
+                    <div class="objectives-list">
+                        <h5>ہمارے نمایاں مقاصد:</h5>
+                        <ul>
+                            <li>قرآنِ کریم کو تجوید اور حسنِ قرات کے ساتھ سکھانا۔</li>
+                            <li>طلبہ کی اخلاقی اور روحانی تربیت پر خصوصی توجہ۔</li>
+                            <li>دینی تعلیمات کے ساتھ ساتھ جدید دور کے تقاضوں کے مطابق رہنمائی۔</li>
+                        </ul>
+                    </div>
+
+                    <div class="intro-contact">
+                        رابطہ کے لیے کلک کریں: <a href="tel:03003508408">03003508408</a>
+                    </div>
+                </div>
+
+                <div class="principal-box-corner" data-aos="fade-left">
+                    <div class="p-image">
+                        <img src="faqeer-abdullah.png" alt="فقیر عبداللہ">
+                    </div>
+                    <div class="p-header">مہتمم</div>
+                    <div class="p-name">فقیر عبداللہ</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="dept-section gray-bg">
+        <div class="container">
+            <div class="section-title" data-aos="fade-left">
+                <h3>شعبہ جات</h3>
+                <div class="line"></div>
+            </div>
+            <div class="dept-grid">
+                <div class="dept-card" data-aos="fade-up">
+                    <div class="icon">📖</div>
+                    <h4>شعبہ ناظرہ قرآن کریم</h4>
+                    <p>"اس شعبے میں بچوں کو تجوید کے بنیادی قوانین کے ساتھ قرآنِ مجید کی تلاوت سکھائی جاتی ہے تاکہ وہ
+                        مخارج کی ادائیگی کے ساتھ پڑھ سکیں۔"</p>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon">✒️</div>
+                    <h4>شعبہ حفظِ قرآن</h4>
+                    <p>"ماہر اساتذہ کی دیکھ بھال میں بچوں کو قرآنِ مجید حفظ کروایا جاتا ہے، ساتھ ہی ساتھ ان کی دہرائی
+                        (منزل) پر خصوصی توجہ دی جاتی ہے۔"</p>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon">📜</div>
+                    <h4>شعبہ تجوید و قرات</h4>
+                    <p>"قرآنِ پاک کو اس کے اصل لہجے اور قواعد کے مطابق پڑھنے کی مخصوص ٹریننگ دی جاتی ہے۔"</p>
+                </div>
+                <div class="dept-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon">�️</div>
+                    <h4>شعبہ تربیت و اخلاقیات</h4>
+                    <p>"تعلیم کے ساتھ ساتھ طلبہ کی دینی اور اخلاقی تربیت پر توجہ دی جاتی ہے تاکہ وہ ایک باعمل مسلمان بن
+                        سکیں۔"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Timings Section -->
+    <section id="timings" class="timings-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3>اوقاتِ تعلیم</h3>
+                <div class="line"></div>
+            </div>
+            <div class="timings-container" data-aos="zoom-in">
+                <div class="timings-grid">
+                    <div class="timing-card">
+                        <div class="t-icon">☀️</div>
+                        <h4>صبح کا شفٹ</h4>
+                        <p class="time">8:00 AM سے 12:00 PM</p>
+                    </div>
+                    <div class="timing-card">
+                        <div class="t-icon">🌙</div>
+                        <h4>شام کا شفٹ</h4>
+                        <p class="time">4:00 PM سے مغرب</p>
+                    </div>
+                    <div class="timing-card holiday">
+                        <div class="t-icon">🕌</div>
+                        <h4>ہفتہ وار رخصت</h4>
+                        <p class="day">صرف جمعہ المبارک</p>
+                    </div>
+                </div>
+                <div class="office-hours">
+                    <p><strong>نوٹ:</strong> دفتری اوقات اور ملاقات کے لیے صبح 8:00 بجے سے ظہر تک رابطہ کیا جا سکتا ہے۔
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="admission" class="form-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h3>داخلہ فارم</h3>
+                <p class="supervision">(زیرِ سرپرستی: فقیر عبداللہ)</p>
+                <div class="line"></div>
+            </div>
+            <div class="form-container" data-aos="fade-up">
+                <div class="form-header">
+                    <h4>درخواست برائے داخلہ</h4>
+                </div>
+                <form id="admission-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="student-name">طالب علم کا نام</label>
+                            <input type="text" id="student-name" placeholder="طالب علم کا پورا نام لکھیں" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="father-name">والد کا نام</label>
+                            <input type="text" id="father-name" placeholder="والد کا نام لکھیں" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">تاریخِ پیدائش</label>
+                            <input type="date" id="dob" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dept">مطلوبہ شعبہ</label>
+                            <select id="student-dept" required>
+                                <option value="" disabled selected>منتخب کریں</option>
+                                <option value="qaida">قاعدہ</option>
+                                <option value="nazra">ناظرہ</option>
+                                <option value="hifz">حفظِ قرآن</option>
+                                <option value="tajweed">تجوید و قرات</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="education">تعلیمی قابلیت</label>
+                            <input type="text" id="education" placeholder="اسکول کا درجہ یا سابقہ تعلیم">
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp">رابطہ نمبر (WhatsApp)</label>
+                            <input type="tel" id="whatsapp" placeholder="03XXXXXXXXX" required>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="address">مکمل پتہ</label>
+                        <textarea id="address" rows="3" placeholder="گھر کا مکمل پتہ لکھیں"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-dark wide">داخلہ فارم جمع کروائیں</button>
+                    <div id="success-msg" class="success-message" style="display: none;">
+                        انشاء اللہ، جلد ہی آپ سے 03003508408 پر رابطہ کیا جائے گا۔
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Contact Button -->
+    <a href="https://wa.me/923003508408" class="floating-btn" target="_blank">
+        آج ہی رابطہ کریں
+    </a>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-banner" data-aos="fade-down">
+            <div class="container">
+                <h3>ہم سے رابطہ کریں - ادارہ تعلیم القرآن صدیقیہ</h3>
+                <p>ہماری خدمات اور داخلہ سے متعلق معلومات کے لیے نیچے دیے گئے ذرائع سے رابطہ کریں۔</p>
+            </div>
+        </div>
+
+        <div class="container contact-container">
+            <div class="contact-grid">
+                <div class="contact-details" data-aos="fade-right">
+                    <div class="detail-item">
+                        <span class="label">سرپرستِ اعلیٰ:</span>
+                        <span class="value">فقیر عبداللہ (Faqeer Abdullah)</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">موبائل نمبر:</span>
+                        <span class="value"><a href="tel:03003508408">03003508408</a></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">واٹس ایپ:</span>
+                        <span class="value"><a href="https://wa.me/923003508408" target="_blank">رابطہ کرنے کے لیے یہاں
+                                کلک کریں</a></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">اوقاتِ ملاقات:</span>
+                        <span class="value">صبح 8:00 بجے سے ظہر تک</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">پتہ (Address):</span>
+                        <span class="value">جامعہ تعلیم القرآن صدیقیہ [یہاں اپنا مکمل پتہ درج کریں]</span>
+                    </div>
+                </div>
+
+                <div class="contact-map" data-aos="fade-left">
+                    <!-- Google Map Placeholder -->
+                    <div class="map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.664063989!2d67.0583!3d24.8933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDUzJzM1LjkiTiA2N8KwMDMnMjkuOSJF!5e0!3m2!1sen!2s!4v123456789"
+                            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col about-col">
+                <h3>تعلیم القرآن صدیقیہ</h3>
+                <p>"انشاء اللہ، ہمارا مقصد نئی نسل کو قرآنِ پاک کی صحیح تعلیم اور بہترین دینی تربیت سے آراستہ کرنا ہے۔
+                    فقیر عبداللہ کی سرپرستی میں یہ ادارہ دن رات دینی خدمت میں مصروف ہے۔"</p>
+                <div class="supervision-footer">
+                    <span>زیرِ سرپرستی: فقیر عبداللہ</span>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col links-col">
+                <h4>ضروری لنکس</h4>
+                <ul>
+                    <li><a href="#home">مرکزی صفحہ</a></li>
+                    <li><a href="#departments">شعبہ جات</a></li>
+                    <li><a href="#admission">داخلہ فارم</a></li>
+                    <li><a href="#contact">آج ہی رابطہ کریں</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Contact Info -->
+            <div class="footer-col contact-col">
+                <h4>رابطہ کی معلومات</h4>
+                <div class="footer-contact-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:03003508408">03003508408</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fab fa-whatsapp" style="color: #25d366;"></i>
+                    <a href="https://wa.me/923003508408" target="_blank">واٹس ایپ پر رابطہ کریں</a>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/search?q=village+ghulam+muhmmad+thaheem" target="_blank">پتہ: گاؤں
+                        غلام محمد تھہیم (لوکیشن)</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="copyright-bar">
+            <div class="container">
+                <p>Copyright &copy; 2026 تعلیم القرآن صدیقیہ - جملہ حقوق محفوظ ہیں۔</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById('theme-toggle');
+        themeBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+            const isDark = document.body.classList.contains('dark-theme');
+            themeBtn.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        });
+
+        // Language Switch Logic (Dictionary for all 5 languages)
+        const translations = {
+            ur: {
+                title: "تعلیم القرآن صدیقیہ",
+                home: "مرکزی صفحہ",
+                about: "تعارف",
+                depts: "شعبہ جات",
+                admission: "داخلہ فارم",
+                contact: "رابطہ",
+                verse: "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا",
+                trans: "(اور قرآن کو خوب ٹھہر ٹھہر کر پڑھا کرو)",
+                btnContact: "آج ہی رابطہ کریں",
+                dir: "rtl"
+            },
+            en: {
+                title: "Taleem-ul-Quran Siddiqia",
+                home: "Home",
+                about: "About Us",
+                depts: "Departments",
+                admission: "Admission Form",
+                contact: "Contact",
+                verse: "And Recite the Quran Clearly",
+                trans: "(Recite with proper pronunciation and rhythm)",
+                btnContact: "Contact Now",
+                dir: "ltr"
+            },
+            sd: {
+                title: "تعليم القرآن صديقية",
+                home: "مکزي صفحو",
+                about: "تعارف",
+                depts: "شعبا",
+                admission: "داخلہ فارم",
+                contact: "رابطو",
+                verse: "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا",
+                trans: "(۽ قرآن کي چڱيءَ طرح ترتيل سان پڙهه)",
+                btnContact: "اڄ ئي رابطو ڪريو",
+                dir: "rtl"
+            },
+            ar: {
+                title: "تعليم القرآن الصديقية",
+                home: "الصفحة الرئيسية",
+                about: "عن المركز",
+                depts: "الأقسام",
+                admission: "طلب الالتحاق",
+                contact: "اتصل بنا",
+                verse: "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا",
+                trans: "(ورتل القُرآن ترتيلاً)",
+                btnContact: "اتصل بنا اليوم",
+                dir: "rtl"
+            },
+            fa: {
+                title: "تعلیم القرآن صدیقیہ",
+                home: "صفحه اصلی",
+                about: "درباره ما",
+                depts: "بخش ها",
+                admission: "فرم پذیرش",
+                contact: "تماس",
+                verse: "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا",
+                trans: "(و قرآن را با ترتیل بخوان)",
+                btnContact: "همین امروز تماس بگیرید",
+                dir: "rtl"
+            }
+        };
+
+        function changeLanguage(lang) {
+            if (translations[lang]) {
+                const data = translations[lang];
+                document.documentElement.dir = data.dir;
+                document.documentElement.lang = lang;
+
+                document.getElementById('site-title').innerText = data.title;
+                document.querySelector('.hero-banner .quran-verse').innerText = data.verse;
+                document.querySelector('.hero-banner .translation').innerText = data.trans;
+
+                // Navigation items
+                const navLinks = document.querySelectorAll('.main-nav ul li a');
+                navLinks[0].innerText = data.home;
+                navLinks[1].innerText = data.about;
+                navLinks[2].innerText = data.depts;
+                navLinks[3].innerText = data.admission;
+                navLinks[4].innerText = data.contact;
+
+                document.querySelector('.header-action .btn').innerText = data.btnContact;
+                if (document.querySelector('.floating-btn')) {
+                    document.querySelector('.floating-btn').innerText = data.btnContact;
+                }
+            }
+        }
+
+        // Form submission handler
+        document.getElementById('admission-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            this.style.opacity = '0.5';
+            this.querySelector('button').disabled = true;
+
+            setTimeout(() => {
+                this.reset();
+                this.style.opacity = '1';
+                this.querySelector('button').disabled = false;
+                document.getElementById('success-msg').style.display = 'block';
+
+                // Scroll to message
+                document.getElementById('success-msg').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 800);
+        });
+    </script>
+</body>
+
+</html>
